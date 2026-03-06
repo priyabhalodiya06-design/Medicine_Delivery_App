@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\item_orders.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\item_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\item_cart.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\item_category.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\item_payment.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\item_payment.xml"
+    },
+    {
+        "merged": "com.example.meds.app-mergeDebugResources-31:/layout/admin_dashboard.xml",
+        "source": "com.example.meds.app-main-34:/layout/admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activiy_main.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activiy_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\admin_login_activity.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\admin_login_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\item_customer.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\item_customer.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_payment_billing.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_payment_billing.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_category.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\admin_dashboard.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_view_customers.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_view_customers.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\item_category_with_medicines.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\item_category_with_medicines.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_medicine_detail.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_medicine_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_checkout.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\item_medicine.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\item_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\acivity_manage_medicines.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\acivity_manage_medicines.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_bill.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_bill.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_manage_orders.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_manage_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-mergeDebugResources-31:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\HP'S\\.gradle\\daemon\\9.0-milestone-1\\com.example.meds.app-main-34:\\layout\\activity_home.xml"
+    }
+]
